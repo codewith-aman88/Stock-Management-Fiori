@@ -1,0 +1,48 @@
+<core:FragmentDefinition
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+
+    <Dialog
+        id="productDialog"
+        title="Add Product"
+        contentWidth="30rem">
+
+        <content>
+            <VBox id="_IDGenVBox6" class="sapUiSmallMargin">
+                <Label id="_IDGenLabel11" text="Product Name" labelFor="productName"/>
+                <Input id="productName" maxLength="100"/>
+
+                <Label id="_IDGenLabel12" text="Category" labelFor="productCategory"/>
+                <Select id="productCategory" items="{/Categories}">
+                    <core:Item id="_IDGenItem1" key="{CategoryID}" text="{CategoryName}"/>
+                </Select>
+
+                <Label id="_IDGenLabel13" text="Created Date" labelFor="productCreatedDate"/>
+                <DatePicker
+                    id="productCreatedDate"
+                    valueFormat="yyyy-MM-dd"
+                    displayFormat="medium"/>
+
+                <Label id="_IDGenLabel14" text="Unit Price (USD)" labelFor="productUnitPrice"/>
+                <Input id="productUnitPrice" type="Number"/>
+
+                <Label id="_IDGenLabel15" text="Units In Stock" labelFor="productUnitsInStock"/>
+                <Input id="productUnitsInStock" type="Number"/>
+
+                <Label id="_IDGenLabel16" text="Quantity Per Unit" labelFor="productQuantityPerUnit"/>
+                <Input id="productQuantityPerUnit"/>
+            </VBox>
+        </content>
+
+        <beginButton>
+            <Button id="_IDGenButton1"
+                text="Save"
+                type="Emphasized"
+                press="onSaveProductDialog"/>
+        </beginButton>
+
+        <endButton>
+            <Button id="_IDGenButton5" text="Cancel" press="onCancelProductDialog"/>
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

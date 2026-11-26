@@ -1,0 +1,315 @@
+{
+  "Products": [
+    {
+      "ProductID": 1,
+      "ProductName": "Chai",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 18,
+      "CreatedDate": "2026-01-10",
+      "UnitsInStock": 39,
+      "QuantityPerUnit": "10 boxes x 20 bags"
+    },
+    {
+      "ProductID": 2,
+      "ProductName": "Chang",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 19,
+      "CreatedDate": "2026-02-15",
+      "UnitsInStock": 17,
+      "QuantityPerUnit": "24 bottles"
+    },
+    {
+      "ProductID": 3,
+      "ProductName": "Aniseed Syrup",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 10,
+      "CreatedDate": "2026-03-20",
+      "UnitsInStock": 13,
+      "QuantityPerUnit": "12 bottles"
+    },
+    {
+      "ProductID": 4,
+      "ProductName": "Chef Anton Cajun Seasoning",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 22,
+      "CreatedDate": "2026-04-12",
+      "UnitsInStock": 53,
+      "QuantityPerUnit": "48 jars"
+    },
+    {
+      "ProductID": 5,
+      "ProductName": "Grandma Spread",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 25,
+      "CreatedDate": "2026-05-05",
+      "UnitsInStock": 120,
+      "QuantityPerUnit": "12 jars"
+    },
+    {
+      "ProductID": 6,
+      "ProductName": "Coffee",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 15,
+      "CreatedDate": "2026-06-08",
+      "UnitsInStock": 75,
+      "QuantityPerUnit": "20 packets"
+    },
+    {
+      "ProductID": 7,
+      "ProductName": "Green Tea",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 20,
+      "CreatedDate": "2026-07-11",
+      "UnitsInStock": 80,
+      "QuantityPerUnit": "15 boxes"
+    },
+    {
+      "ProductID": 8,
+      "ProductName": "Tomato Sauce",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 12,
+      "CreatedDate": "2026-08-04",
+      "UnitsInStock": 64,
+      "QuantityPerUnit": "24 bottles"
+    },
+    {
+      "ProductID": 9,
+      "ProductName": "Mayonnaise",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 18,
+      "CreatedDate": "2026-09-09",
+      "UnitsInStock": 41,
+      "QuantityPerUnit": "20 jars"
+    },
+    {
+      "ProductID": 10,
+      "ProductName": "Black Coffee",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 21,
+      "CreatedDate": "2026-10-01",
+      "UnitsInStock": 49,
+      "QuantityPerUnit": "10 boxes"
+    },
+    {
+      "ProductID": 11,
+      "ProductName": "Orange Juice",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 16,
+      "CreatedDate": "2026-10-05",
+      "UnitsInStock": 70,
+      "QuantityPerUnit": "30 bottles"
+    },
+    {
+      "ProductID": 12,
+      "ProductName": "Apple Juice",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 17,
+      "CreatedDate": "2026-10-12",
+      "UnitsInStock": 68,
+      "QuantityPerUnit": "30 bottles"
+    },
+    {
+      "ProductID": 13,
+      "ProductName": "Soy Sauce",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 14,
+      "CreatedDate": "2026-10-18",
+      "UnitsInStock": 60,
+      "QuantityPerUnit": "18 bottles"
+    },
+    {
+      "ProductID": 14,
+      "ProductName": "Chili Sauce",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 15,
+      "CreatedDate": "2026-10-22",
+      "UnitsInStock": 57,
+      "QuantityPerUnit": "24 bottles"
+    },
+    {
+      "ProductID": 15,
+      "ProductName": "Mineral Water",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 8,
+      "CreatedDate": "2026-11-01",
+      "UnitsInStock": 200,
+      "QuantityPerUnit": "50 bottles"
+    },
+    {
+      "ProductID": 16,
+      "ProductName": "Lemon Soda",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 12,
+      "CreatedDate": "2026-11-03",
+      "UnitsInStock": 90,
+      "QuantityPerUnit": "24 cans"
+    },
+    {
+      "ProductID": 17,
+      "ProductName": "Energy Drink",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 30,
+      "CreatedDate": "2026-11-05",
+      "UnitsInStock": 55,
+      "QuantityPerUnit": "12 cans"
+    },
+    {
+      "ProductID": 18,
+      "ProductName": "Chocolate Syrup",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 27,
+      "CreatedDate": "2026-11-07",
+      "UnitsInStock": 37,
+      "QuantityPerUnit": "12 bottles"
+    },
+    {
+      "ProductID": 19,
+      "ProductName": "Honey",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 32,
+      "CreatedDate": "2026-11-09",
+      "UnitsInStock": 44,
+      "QuantityPerUnit": "15 jars"
+    },
+    {
+      "ProductID": 20,
+      "ProductName": "Cold Coffee",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 24,
+      "CreatedDate": "2026-11-11",
+      "UnitsInStock": 59,
+      "QuantityPerUnit": "20 bottles"
+    },
+    {
+      "ProductID": 21,
+      "ProductName": "Iced Tea",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 19,
+      "CreatedDate": "2026-11-13",
+      "UnitsInStock": 71,
+      "QuantityPerUnit": "20 bottles"
+    },
+    {
+      "ProductID": 22,
+      "ProductName": "Barbecue Sauce",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 23,
+      "CreatedDate": "2026-11-15",
+      "UnitsInStock": 48,
+      "QuantityPerUnit": "18 bottles"
+    },
+    {
+      "ProductID": 23,
+      "ProductName": "Mustard Sauce",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 13,
+      "CreatedDate": "2026-11-16",
+      "UnitsInStock": 52,
+      "QuantityPerUnit": "18 jars"
+    },
+    {
+      "ProductID": 24,
+      "ProductName": "Mango Juice",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 16,
+      "CreatedDate": "2026-11-17",
+      "UnitsInStock": 83,
+      "QuantityPerUnit": "24 bottles"
+    },
+    {
+      "ProductID": 25,
+      "ProductName": "Pineapple Juice",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 18,
+      "CreatedDate": "2026-11-18",
+      "UnitsInStock": 77,
+      "QuantityPerUnit": "24 bottles"
+    },
+    {
+      "ProductID": 26,
+      "ProductName": "Tomato Ketchup",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 11,
+      "CreatedDate": "2026-11-19",
+      "UnitsInStock": 69,
+      "QuantityPerUnit": "24 bottles"
+    },
+    {
+      "ProductID": 27,
+      "ProductName": "Vanilla Syrup",
+      "CategoryID": 2,
+      "CategoryName": "Condiments",
+      "UnitPrice": 29,
+      "CreatedDate": "2026-11-20",
+      "UnitsInStock": 28,
+      "QuantityPerUnit": "10 bottles"
+    },
+    {
+      "ProductID": 28,
+      "ProductName": "Espresso",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 35,
+      "CreatedDate": "2026-11-21",
+      "UnitsInStock": 24,
+      "QuantityPerUnit": "10 packs"
+    },
+    {
+      "ProductID": 29,
+      "ProductName": "Cappuccino",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 38,
+      "CreatedDate": "2026-11-22",
+      "UnitsInStock": 30,
+      "QuantityPerUnit": "10 packs"
+    },
+    {
+      "ProductID": 30,
+      "ProductName": "Hot Chocolate",
+      "CategoryID": 1,
+      "CategoryName": "Beverages",
+      "UnitPrice": 26,
+      "CreatedDate": "2026-11-23",
+      "UnitsInStock": 46,
+      "QuantityPerUnit": "15 packs"
+    }
+  ],
+
+  "Categories": [
+    {
+      "CategoryID": "1",
+      "CategoryName": "Beverages"
+    },
+    {
+      "CategoryID": "2",
+      "CategoryName": "Condiments"
+    }
+  ]
+}

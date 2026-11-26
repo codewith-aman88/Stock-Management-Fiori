@@ -1,0 +1,162 @@
+.productDetailPage .sapMPageBgStandard {
+    background: #f4f6f9;
+}
+
+.productDetailLayout {
+    box-sizing: border-box;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 2rem;
+}
+
+.productDetailHeading {
+    margin: 0 0 1.25rem;
+}
+
+.productDetailEyebrow,
+.productMetricLabel {
+    color: #64748b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.productDetailSubheading,
+.productId {
+    color: #64748b;
+}
+
+.productDetailCarousel {
+    overflow: hidden;
+    border-radius: 0.75rem;
+}
+
+.productDetailCard {
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 0.25rem 1rem rgba(15, 23, 42, 0.06);
+}
+
+.productCardContent {
+    padding: 1.5rem;
+}
+
+.productHero {
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.productIdentity {
+    gap: 1rem;
+}
+
+.productIdentityText {
+    gap: 0.25rem;
+}
+
+.productName {
+    margin-top: 0.25rem;
+}
+
+.productPricePanel {
+    min-width: 9rem;
+    padding: 1rem 1.25rem;
+    border-radius: 0.625rem;
+    background: #f1f5f9;
+}
+
+.productPricePanel .sapMObjectNumberText {
+    color: #0f172a;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.productActionBar {
+    margin: 0.5rem 0 1rem;
+    padding: 0;
+    border-bottom: 1px solid #e8edf3;
+    background: transparent;
+}
+
+.productMetricGrid {
+    margin-bottom: 1.25rem;
+}
+
+.productMetricCard {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 1rem 1.125rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.625rem;
+    background: #fff;
+}
+
+.productMetricCard .sapMTitle {
+    margin: 0.4rem 0 0.2rem;
+}
+
+.productMetricCard .sapMObjectNumberText {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.productPackagingForm {
+    padding-top: 0.25rem;
+}
+
+@media (max-width: 600px) {
+    .productDetailLayout {
+        padding: 1rem;
+    }
+
+    .productCardContent {
+        padding: 1rem;
+    }
+
+    .productIdentity {
+        align-items: flex-start;
+    }
+
+    .productPricePanel {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+}
+
+.productFilterHeader.sapMTB {
+    min-height: 3rem;
+    padding: 0 0.5rem;
+    border-bottom: 0;
+    background: transparent;
+}
+
+.productFilterField {
+    box-sizing: border-box;
+    max-width: 11rem;
+    padding: 0.25rem 0.5rem 0.5rem;
+}
+
+.productFilterField .sapMLabel {
+    padding-bottom: 0.125rem;
+}
+
+.productFilterSearch {
+    padding-top: 1.5rem;
+}
+
+.productFilterActions {
+    padding-top: 1.5rem;
+}
+
+.productFilterActionButtons {
+    gap: 0.5rem;
+}
+
+.productStatus,
+.productStatus .sapMObjStatusText {
+    white-space: nowrap;
+}

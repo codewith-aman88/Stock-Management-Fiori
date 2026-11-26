@@ -1,0 +1,199 @@
+<mvc:View
+    controllerName="com.vendor.stock.controller.ProductList"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+
+<Page id="_IDGenPage1" title="{i18n>title}">
+
+    <content>
+
+        <VBox id="idProductFilterBar" class="sapUiResponsiveMargin sapUiSizeCompact productFilterBar">
+            <OverflowToolbar id="_IDGenOverflowToolbar2" class="productFilterHeader">
+                <Title id="_IDGenTitle" text="Filters" level="H1"/>
+                <ToolbarSpacer id="_IDGenToolbarSpacer1"/>
+            </OverflowToolbar>
+
+            <l:Grid id="_IDGenGrid"
+                defaultSpan="XL2 L2 M6 S12"
+                hSpacing="0"
+                vSpacing="0"
+                class="productFilterGrid">
+                <VBox id="_IDGenVBox2" class="productFilterField productFilterSearch">
+                    <SearchField
+                        id="_IDGenSearchField"
+                        width="100%"
+                        placeholder="Search"/>
+                </VBox>
+
+                <VBox id="_IDGenVBox" class="productFilterField">
+                    <Label id="_IDGenLabel" text="Category" labelFor="idCategory"/>
+                    <ComboBox
+                        id="idCategory"
+                        width="100%"
+                        showClearIcon="true"
+                        items="{/Categories}">
+                        <core:Item
+                            id="_IDGenItem"
+                            key="{CategoryID}"
+                            text="{CategoryName}"/>
+                    </ComboBox>
+                </VBox>
+
+                <VBox id="idProductIDFilter" class="productFilterField">
+                    <Label id="_IDGenLabel1" text="Product ID" labelFor="idProductID"/>
+                    <Input
+                        id="idProductID"
+                        type="Number"
+                        width="100%"
+                        showClearIcon="true"
+                        placeholder="Search"/>
+                </VBox>
+
+                <VBox id="_IDGenVBox3" class="productFilterField">
+                    <Label id="_IDGenLabel3" text="Created Date" labelFor="idDateRange"/>
+                    <DateRangeSelection
+                        id="idDateRange"
+                        width="100%"
+                        showClearIcon="true"/>
+                </VBox>
+                <VBox id="idFilterActions" class="productFilterField productFilterActions">
+                    <HBox alignItems="Center" class="productFilterActionButtons">
+                        <Button
+                            id="idApplyFilters"
+                            text="Go"
+                            type="Emphasized"
+                            press="onApplyFilters"/>
+                        <Button
+                            id="idClearFilters"
+                            text="Clear"
+                            type="Transparent"
+                            press="onCancelFilters"/>
+                    </HBox>
+                </VBox>
+            </l:Grid>
+        </VBox>
+
+        <Table
+              id="idProducts"
+              class="sapUiResponsiveMargin"
+              items="{/Products}"
+              mode="MultiSelect"
+              growing="true"
+              width="auto"
+              fixedLayout="false">
+
+           <headerToolbar>
+
+     <OverflowToolbar id="_IDGenOverflowToolbar">
+
+        <Title
+            id="idTableTitle"
+            text="Product Catalog"
+            level="H2"/>
+
+        <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+
+        <Button id="_IDGenButton2"
+            text="Add Product"
+            icon="sap-icon://add"
+            type="Emphasized"
+            press="onCreateProduct"/>
+
+        <Button id="idViewSelected"
+            text="View Selected"
+            icon="sap-icon://show"
+            press="onViewSelected"/>
+
+        <Button id="_IDGenButton3"
+            text="Edit Selected"
+            icon="sap-icon://edit"
+            press="onEditSelected"/>
+
+        <Button id="_IDGenButton4"
+            text="Delete Selected"
+            icon="sap-icon://delete"
+            type="Negative"
+            press="onDeleteSelected"/>
+
+        <Button id="idDownload"
+            text="Download"
+            icon="sap-icon://excel-attachment"
+            press="onDownload"/>
+
+    </OverflowToolbar>
+
+</headerToolbar>
+
+ <columns>
+
+    <Column id="_IDGenColumn1">
+        <Text id="_IDGenText6" text="Product ID"/>
+    </Column>
+
+    <Column id="_IDGenColumn2">
+        <Text id="_IDGenText7" text="Product Name"/>
+    </Column>
+
+    <Column id="_IDGenColumn3">
+        <Text id="_IDGenText8" text="Category"/>
+    </Column>
+
+    <Column id="_IDGenColumn4">
+        <Text id="_IDGenText9" text="Created Date"/>
+    </Column>
+
+    <Column id="_IDGenColumn5" hAlign="End">
+        <Text id="_IDGenText10" text="Price"/>
+    </Column>
+
+    <Column id="_IDGenColumn6">
+        <Text id="_IDGenText114" text="Status"/>
+    </Column>
+
+</columns>
+
+            <items>
+
+                <ColumnListItem id="_IDGenColumnListItem">
+
+                    <cells>
+
+                        <Text id="_IDGenText11" text="{ProductID}"/>
+
+                        <Link id="_IDGenLink"
+                            text="{ProductName}"
+                            press="onProductPress"/>
+
+                        <Text id="_IDGenText12" text="{CategoryName}"/>
+
+                        <Text id="_IDGenText13" text="{CreatedDate}"/>
+
+                        <ObjectNumber id="_IDGenObjectNumber1"
+                            number="{UnitPrice}"
+                            unit="USD"/>
+
+                        <ObjectStatus
+                            id="_IDGenStatusSelect"
+                            text="{Status}"
+                            state="{= ${Status} === 'Open' ? 'Warning' : ${Status} === 'In Progress' ? 'Information' : 'Success' }"
+                            inverted="true"
+                            icon="{= ${Status} === 'Completed' ? 'sap-icon://accept' : '' }"
+                            class="productStatus"
+                            active="true"
+                            press="onStatusPress"/>
+
+                    </cells>
+
+                </ColumnListItem>
+
+            </items>
+
+        </Table>
+
+    </content>
+
+</Page>
+
+</mvc:View>
