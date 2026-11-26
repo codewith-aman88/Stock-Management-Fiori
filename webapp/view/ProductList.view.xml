@@ -59,7 +59,7 @@
                         showClearIcon="true"/>
                 </VBox>
                 <VBox id="idFilterActions" class="productFilterField productFilterActions">
-                    <HBox alignItems="Center" class="productFilterActionButtons">
+                    <HBox id="_IDGenHBox2" alignItems="Center" class="productFilterActionButtons">
                         <Button
                             id="idApplyFilters"
                             text="Go"

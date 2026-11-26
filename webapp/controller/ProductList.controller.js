@@ -9,7 +9,7 @@ sap.ui.define(
     "sap/m/MessageBox",
     "sap/m/ActionSheet",
     "sap/ui/model/json/JSONModel",
-    "sap/m/Button"
+    "sap/m/Button",
   ],
   function (
     Controller,
@@ -21,7 +21,7 @@ sap.ui.define(
     MessageBox,
     ActionSheet,
     JSONModel,
-    Button
+    Button,
   ) {
     "use strict";
 
@@ -32,7 +32,7 @@ sap.ui.define(
         oModel.attachRequestCompleted(
           function () {
             this._updateProductCount();
-          }.bind(this)
+          }.bind(this),
         );
 
         this.getOwnerComponent()
@@ -50,10 +50,10 @@ sap.ui.define(
                   oContext
                     .getModel()
                     .setProperty(oContext.getPath() + "/Status", sStatus);
-                }.bind(this)
+                }.bind(this),
               });
-            }.bind(this)
-          )
+            }.bind(this),
+          ),
         });
         this.getView().addDependent(this._oStatusActionSheet);
       },
@@ -65,7 +65,7 @@ sap.ui.define(
           : (this.getView().getModel().getProperty("/Products") || []).length;
 
         this.byId("idTableTitle").setText(
-          "Product Catalog (" + iProductCount + ")"
+          "Product Catalog (" + iProductCount + ")",
         );
       },
 
@@ -87,7 +87,7 @@ sap.ui.define(
         }
 
         this._openProductDialog(
-          aSelectedItems[0].getBindingContext().getObject()
+          aSelectedItems[0].getBindingContext().getObject(),
         );
       },
 
@@ -106,7 +106,7 @@ sap.ui.define(
         this._storeCarouselProductIDs(aProductIDs);
 
         this.getOwnerComponent().getRouter().navTo("RouteProductDetail", {
-          ProductID: aProductIDs[0]
+          ProductID: aProductIDs[0],
         });
       },
 
@@ -150,8 +150,8 @@ sap.ui.define(
               oTable.removeSelections(true);
               this._updateProductCount();
               MessageToast.show("Selected products deleted.");
-            }.bind(this)
-          }
+            }.bind(this),
+          },
         );
       },
 
@@ -162,12 +162,12 @@ sap.ui.define(
           this._pProductDialog = Fragment.load({
             id: this.getView().getId(),
             name: "com.vendor.stock.view.ProductDialog",
-            controller: this
+            controller: this,
           }).then(
             function (oDialog) {
               this.getView().addDependent(oDialog);
               return oDialog;
-            }.bind(this)
+            }.bind(this),
           );
         }
 
@@ -178,27 +178,27 @@ sap.ui.define(
 
             oDialog.setTitle(bIsEdit ? "Edit Product" : "Add Product");
             this.byId("productName").setValue(
-              bIsEdit ? oEditingProduct.ProductName : ""
+              bIsEdit ? oEditingProduct.ProductName : "",
             );
             this.byId("productCategory").setSelectedKey(
-              bIsEdit ? String(oEditingProduct.CategoryID) : ""
+              bIsEdit ? String(oEditingProduct.CategoryID) : "",
             );
             this.byId("productCreatedDate").setValue(
               bIsEdit
                 ? oEditingProduct.CreatedDate
-                : new Date().toISOString().slice(0, 10)
+                : new Date().toISOString().slice(0, 10),
             );
             this.byId("productUnitPrice").setValue(
-              bIsEdit ? String(oEditingProduct.UnitPrice) : ""
+              bIsEdit ? String(oEditingProduct.UnitPrice) : "",
             );
             this.byId("productUnitsInStock").setValue(
-              bIsEdit ? String(oEditingProduct.UnitsInStock) : "0"
+              bIsEdit ? String(oEditingProduct.UnitsInStock) : "0",
             );
             this.byId("productQuantityPerUnit").setValue(
-              bIsEdit ? oEditingProduct.QuantityPerUnit || "" : ""
+              bIsEdit ? oEditingProduct.QuantityPerUnit || "" : "",
             );
             oDialog.open();
-          }.bind(this)
+          }.bind(this),
         );
       },
 
@@ -232,7 +232,7 @@ sap.ui.define(
           Number.isFinite(fUnitPrice),
           fUnitPrice >= 0,
           Number.isInteger(iUnitsInStock),
-          iUnitsInStock >= 0
+          iUnitsInStock >= 0,
         ];
 
         if (aValidationResults.indexOf(false) !== -1) {
@@ -267,7 +267,7 @@ sap.ui.define(
           QuantityPerUnit: this.byId("productQuantityPerUnit")
             .getValue()
             .trim(),
-          Status: bIsEdit ? oEditingProduct.Status || "Open" : "Open"
+          Status: bIsEdit ? oEditingProduct.Status || "Open" : "Open",
         };
 
         if (bIsEdit) {
@@ -326,8 +326,8 @@ sap.ui.define(
             new Filter(
               "ProductID",
               FilterOperator.EQ,
-              parseInt(sProductID, 10)
-            )
+              parseInt(sProductID, 10),
+            ),
           );
         }
 
@@ -336,14 +336,14 @@ sap.ui.define(
             new Filter(
               "CategoryID",
               FilterOperator.EQ,
-              parseInt(sCategoryID, 10)
-            )
+              parseInt(sCategoryID, 10),
+            ),
           );
         }
 
         if (sProductName) {
           aFilters.push(
-            new Filter("ProductName", FilterOperator.Contains, sProductName)
+            new Filter("ProductName", FilterOperator.Contains, sProductName),
           );
         }
 
@@ -355,8 +355,8 @@ sap.ui.define(
               path: "CreatedDate",
               test: function (sValue) {
                 return sValue >= sFrom && sValue <= sTo;
-              }
-            })
+              },
+            }),
           );
         }
 
@@ -370,7 +370,7 @@ sap.ui.define(
             ? aFilters[0]
             : new Filter({
                 filters: aFilters,
-                and: true
+                and: true,
               });
         this.byId("idProducts").getBinding("items").filter([oCombinedFilter]);
         this._updateProductCount();
@@ -403,7 +403,7 @@ sap.ui.define(
       _storeCarouselProductIDs: function (aProductIDs) {
         this.getOwnerComponent().setModel(
           new JSONModel({ ProductIDs: aProductIDs }),
-          "carouselState"
+          "carouselState",
         );
       },
 
@@ -422,7 +422,7 @@ sap.ui.define(
         this._storeCarouselProductIDs(aProductIDs);
 
         this.getOwnerComponent().getRouter().navTo("RouteProductDetail", {
-          ProductID: iProductID
+          ProductID: iProductID,
         });
       },
 
@@ -437,48 +437,50 @@ sap.ui.define(
         var aCols = [
           {
             label: "Product ID",
-            property: "ProductID"
+            property: "ProductID",
           },
 
           {
             label: "Product Name",
-            property: "ProductName"
+            property: "ProductName",
           },
 
           {
             label: "Category",
-            property: "CategoryName"
+            property: "CategoryName",
           },
 
           {
             label: "Created Date",
-            property: "CreatedDate"
+            property: "CreatedDate",
           },
 
           {
             label: "Unit Price",
-            property: "UnitPrice"
+            property: "UnitPrice",
           },
 
           {
             label: "Units In Stock",
-            property: "UnitsInStock"
+            property: "UnitsInStock",
           },
 
           {
             label: "Status",
-            property: "Status"
-          }
+            property: "Status",
+          },
         ];
+
+        // Create a new Spreadsheet instance and build the spreadsheet
 
         var oSettings = {
           workbook: {
-            columns: aCols
+            columns: aCols,
           },
 
           dataSource: aProducts,
 
-          fileName: "ProductCatalog.xlsx"
+          fileName: "ProductCatalog.xlsx",
         };
 
         var oSheet = new Spreadsheet(oSettings);
@@ -486,9 +488,9 @@ sap.ui.define(
         oSheet.build();
 
         MessageToast.show(
-          "Download Started (" + aProducts.length + " products)"
+          "Download Started (" + aProducts.length + " products)",
         );
-      }
+      },
     });
-  }
+  },
 );
